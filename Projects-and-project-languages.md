@@ -24,8 +24,6 @@ You can also pass pagination parameters:
 projects = client.projects('team-id', limit: 20, after: 'cursor')
 ```
 
-See [[Client#pagination]] for details.
-
 ## Retrieve a project
 
 [API doc](https://developers.lokalise.com/reference/get_v1-projects-projectid)
