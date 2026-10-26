@@ -1,8 +1,8 @@
 # Lokalise Vantage Ruby SDK
 
-The `lokalise-vantage` gem provides a Ruby interface for the [[Lokalise Vantage API](https://developers.lokalise.com/)](https://developers.lokalise.com/). It handles HTTP requests, authentication, response parsing, and API errors, allowing you to work with Vantage resources through Ruby methods and objects.
+The `lokalise-vantage` gem provides a Ruby interface for the [Lokalise Vantage API](https://developers.lokalise.com/). It handles HTTP requests, authentication, response parsing, and API errors, allowing you to work with Vantage resources through Ruby methods and objects.
 
-The SDK uses [[HTTPX](https://github.com/HoneyryderChuck/httpx)](https://github.com/HoneyryderChuck/httpx) for HTTP communication and supports configurable timeouts, proxies, connection persistence, and automatic retries for certain network failures.
+The SDK uses [HTTPX](https://github.com/HoneyryderChuck/httpx) for HTTP communication and supports configurable timeouts, proxies, connection persistence, and automatic retries for certain network failures.
 
 ## Getting started
 
