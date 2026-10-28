@@ -1,13 +1,11 @@
 ### Getting started
 
 - [[Home]]
-- [[Installation]]
 - [[Client]]
 
 ### Projects and content
 
-- [[Projects]]
-- [[Project languages]]
+- [[Projects and project languages]]
 - [[Project items]]
 - [[Content units]]
 - [[Segments]]
@@ -15,5 +13,5 @@
 ### Workflows
 
 - [[Tasks]]
-- [[Uploads and imports]]
+- [[Uploads, imports, and translation statuses]]
 - [[Exports]]
