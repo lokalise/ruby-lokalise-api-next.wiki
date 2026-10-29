@@ -1,12 +1,12 @@
 
 # Configuring the client
 
-The `LokaliseVantage::Client` class manages authentication, HTTP connections, and API configuration. You can create a client using the `LokaliseVantage.client` method:
+The `LokaliseVantage::ClientVantage` class manages authentication, HTTP connections, and API configuration. You can create a client using the `LokaliseApiNext.client_vantage` method:
 
 ```ruby
-require 'lokalise_vantage'
+require 'lokalise_api_next'
 
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN')
 )
 ```
@@ -35,7 +35,7 @@ Client settings are established during initialization. To use different settings
 You can configure request and connection timeouts separately:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN'),
   timeout: 120,
   open_timeout: 15
@@ -65,7 +65,7 @@ By default, the SDK does not keep HTTP connections open between separate request
 For applications that make frequent API calls using the same client, you can enable persistent connections:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN'),
   persistent: true
 )
@@ -80,7 +80,7 @@ This can be useful for long-running applications, background workers, or service
 Call `close` to release the client's HTTP connections when they are no longer needed:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN'),
   persistent: true
 )
@@ -102,7 +102,7 @@ If the same client is shared between threads, make sure all active requests have
 To route requests through a proxy server, provide its URL using the `proxy` option:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN'),
   proxy: 'http://localhost:8080'
 )
@@ -113,7 +113,7 @@ The SDK enables HTTPX's proxy plugin when this option is supplied.
 HTTPX supports several proxy protocols, including HTTP, HTTPS, and SOCKS5:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN'),
   proxy: 'socks5://localhost:1080'
 )
@@ -124,7 +124,7 @@ Proxy configuration can be useful when requests must pass through a corporate ne
 You can also combine proxy configuration with persistent connections:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN'),
   proxy: 'http://localhost:8080',
   persistent: true
@@ -136,7 +136,7 @@ client = LokaliseVantage.client(
 The API host and path prefix can be overridden independently:
 
 ```ruby
-client = LokaliseVantage.client(
+client = LokaliseApiNext.client_vantage(
   'test-token',
   api_host: 'http://localhost:3000',
   base_path: '/vantage/v1'
