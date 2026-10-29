@@ -1,7 +1,7 @@
 
 # Configuring the client
 
-The `LokaliseVantage::ClientVantage` class manages authentication, HTTP connections, and API configuration. You can create a client using the `LokaliseApiNext.client_vantage` method:
+The `LokaliseApiNext::ClientVantage` class manages authentication, HTTP connections, and API configuration. You can create a client using the `LokaliseApiNext.client_vantage` method:
 
 ```ruby
 require 'lokalise_api_next'
