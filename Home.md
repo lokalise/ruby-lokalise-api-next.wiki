@@ -13,7 +13,7 @@ Create a client using your Lokalise API token:
 ```ruby
 require 'lokalise_api_next'
 
-client = LokaliseVantage.client_vantage(
+client = LokaliseApiNext.client_vantage(
   ENV.fetch('LOKALISE_VANTAGE_TOKEN')
 )
 ```
@@ -86,7 +86,7 @@ When Vantage returns an API error, the SDK raises `LokaliseVantage::Error` with 
 ```ruby
 begin
   client.project('invalid-project-id')
-rescue LokaliseVantage::Error => e
+rescue LokaliseApiNext::Error => e
   puts e.message
   puts e.code
   puts e.status
