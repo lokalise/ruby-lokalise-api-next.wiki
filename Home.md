@@ -38,7 +38,7 @@ projects.each do |project|
 end
 ```
 
-Responses are converted into Ruby models and collections. For example, `client.project` returns a `LokaliseVantage::Models::Project`, while `client.projects` returns a `LokaliseVantage::Collections::Projects` containing project models.
+Responses are converted into Ruby models and collections. For example, `client.project` returns a `LokaliseApiNext::Models::Vantage::Project`, while `client.projects` returns a `LokaliseApiNext::Collections::Vantage::Projects` containing project models.
 
 ## Pagination
 
@@ -81,7 +81,7 @@ The supported pagination parameters and limits may vary by endpoint.
 
 ## Error handling
 
-When Vantage returns an API error, the SDK raises `LokaliseVantage::Error` with the error message, machine-readable code, HTTP status, and optional details.
+When Vantage returns an API error, the SDK raises `LokaliseApiNext::Error` with the error message, machine-readable code, HTTP status, and optional details.
 
 ```ruby
 begin
@@ -93,7 +93,7 @@ rescue LokaliseApiNext::Error => e
 end
 ```
 
-Responses containing multiple API errors raise `LokaliseVantage::Error::Aggregate`, which provides access to individual errors through `errors`.
+Responses containing multiple API errors raise `LokaliseApiNext::Error::Aggregate`, which provides access to individual errors through `errors`.
 
 ## Documentation
 
